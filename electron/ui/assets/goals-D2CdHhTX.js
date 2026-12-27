@@ -1,0 +1,1 @@
+import{I as o}from"./index-DEQ_mcAx.js";const t={createGoal:a=>o.post("/goals",a),listGoals:()=>o.get("/goals"),getGoal:a=>o.get(`/goals/${a}`),updateGoal:(a,e)=>o.patch(`/goals/${a}`,e),deleteGoal:a=>o.delete(`/goals/${a}`)};export{t as g};

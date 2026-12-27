@@ -1,0 +1,13 @@
+{
+  "name": "lumina-agent",
+  "productName": "Ariadne",
+  "private": true,
+  "version": "2.0.0-alpha.1",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "43.3.0"
+  }
+}
